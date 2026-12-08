@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">
+  <rect width="1200" height="630" fill="#14161a"/>
+  <rect x="0" y="0" width="1200" height="6" fill="#6cb2f5"/>
+  <text x="72" y="126" fill="#eef1f4" font-size="62" font-weight="700" letter-spacing="-1">Luca Pisani</text>
+  <text x="72" y="192" fill="#eef1f4" font-size="34">Maintainer of py-libp2p — the Python implementation of libp2p</text>
+  <text x="72" y="238" fill="#b3bac4" font-size="30">I review and build peer-to-peer and agent-networking code</text>
+
+  <g fill="#eef1f4" font-size="30">
+    <text x="72" y="330" font-weight="700">347</text><text x="140" y="330" fill="#b3bac4">commits to py-libp2p · top-5 of 98 contributors</text>
+    <text x="72" y="378" font-weight="700">103</text><text x="140" y="378" fill="#b3bac4">PRs by others reviewed &amp; merged</text>
+    <text x="72" y="426" font-weight="700">≈1.2M</text><text x="182" y="426" fill="#b3bac4">downloads/month · 6 multiformats packages</text>
+  </g>
+
+  <rect x="72" y="470" width="1056" height="1" fill="#3a4048"/>
+  <text x="72" y="524" fill="#6cb2f5" font-size="30" font-weight="700">Reviews from €2,000 · retainers from €45/h · 20 h/week</text>
+  <text x="72" y="572" fill="#b3bac4" font-size="26">Verona, Italy (CET) · luca.pisani@birdo.net · github.com/acul71 · figures as of Dec 2026</text>
+</svg>
